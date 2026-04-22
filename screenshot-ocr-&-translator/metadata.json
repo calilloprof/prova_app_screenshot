@@ -1,0 +1,5 @@
+{
+  "name": "Screenshot OCR & Translator",
+  "description": "Estrai testo dai tuoi screenshot e traducilo istantaneamente in italiano.",
+  "requestFramePermissions": []
+}
